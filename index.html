@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sylejman Barja | Avokat i Autorizuar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-dark:#0a0d14;
+      --bg-dark-2:#111827;
+      --gold:#d4af37;
+      --text-light:#f9fafb;
+      --text-muted:#9ca3af;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:Inter, sans-serif;
+      background:var(--bg-dark);
+      color:var(--text-light);
+      line-height:1.8;
+    }
+    header{
+      min-height:100vh;
+      background:linear-gradient(rgba(10,13,20,.92),rgba(10,13,20,.92)),url('https://images.unsplash.com/photo-1523292562811-8fa7962a78c8?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display:flex;
+      flex-direction:column;
+    }
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:30px 10%;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    nav h1{
+      font-family:Playfair Display, serif;
+      font-size:30px;
+      letter-spacing:2px;
+      color:var(--gold);
+    }
+    nav ul{list-style:none;display:flex;gap:40px}
+    nav a{
+      text-decoration:none;
+      color:var(--text-light);
+      font-weight:500;
+      letter-spacing:.5px;
+      position:relative;
+    }
+    nav a::after{
+      content:'';
+      position:absolute;
+      left:0;bottom:-8px;
+      width:0;height:2px;
+      background:var(--gold);
+      transition:.4s;
+    }
+    nav a:hover::after{width:100%}
+
+    .hero{
+      flex:1;
+      display:flex;
+      align-items:center;
+      padding:0 10%;
+    }
+    .hero-content{max-width:720px}
+    .hero h2{
+      font-family:Playfair Display, serif;
+      font-size:64px;
+      margin-bottom:24px;
+    }
+    .hero p{
+      font-size:19px;
+      color:#e5e7eb;
+      margin-bottom:40px;
+    }
+    .btn{
+      display:inline-block;
+      padding:18px 44px;
+      background:var(--gold);
+      color:#020617;
+      font-weight:600;
+      border-radius:60px;
+      text-decoration:none;
+      transition:.4s;
+    }
+    .btn:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+
+    section{padding:120px 10%}
+    .section-title{
+      font-family:Playfair Display, serif;
+      font-size:44px;
+      margin-bottom:70px;
+      text-align:center;
+      color:var(--gold);
+      letter-spacing:1px;
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:80px;
+      align-items:center;
+    }
+    .about img{
+      width:100%;
+      border-radius:30px;
+      box-shadow:0 30px 80px rgba(0,0,0,.6);
+    }
+    .about p{font-size:18px;color:#e5e7eb}
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:40px;
+    }
+    .card{
+      background:linear-gradient(145deg,var(--bg-dark-2),#020617);
+      padding:60px 40px;
+      border-radius:28px;
+      transition:.4s;
+      border:1px solid rgba(255,255,255,.08);
+    }
+    .card:hover{transform:translateY(-14px);border-color:var(--gold)}
+    .card h3{font-size:22px;margin-bottom:18px;color:var(--gold)}
+    .card p{color:var(--text-muted)}
+
+    .contact{
+      background:linear-gradient(135deg,#020617,var(--bg-dark-2));
+      border-radius:40px;
+      padding:90px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:70px;
+      border:1px solid rgba(255,255,255,.08);
+    }
+    .contact h3{
+      font-family:Playfair Display, serif;
+      font-size:38px;
+      margin-bottom:30px;
+      color:var(--gold);
+    }
+    .contact p{color:#e5e7eb;font-size:17px;margin-bottom:14px}
+
+    footer{
+      background:#020617;
+      padding:40px;
+      text-align:center;
+      color:#9ca3af;
+      font-size:14px;
+      letter-spacing:.5px;
+    }
+
+    @media(max-width:900px){
+      .about,.contact{grid-template-columns:1fr}
+      .hero h2{font-size:48px}
+      section{padding:90px 7%}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>BARJA LAW</h1>
+    <ul>
+      <li><a href="#about">Rreth Avokatit</a></li>
+      <li><a href="#services">Fushat e Praktikës</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-content">
+      <h2>Sylejman Barja</h2>
+      <p>Avokat i autorizuar që ofron përfaqësim juridik elitar, strategjik dhe konfidencial për individë dhe biznese në Mitrovicë.</p>
+      <a href="#contact" class="btn">Konsultë Konfidenciale</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <h2 class="section-title">Profil Profesional</h2>
+  <div class="about">
+    <p>Sylejman Barja është avokat i përkushtuar me reputacion për profesionalizëm, integritet dhe qasje strategjike. Me përvojë të gjerë në çështje komplekse ligjore, ai përfaqëson klientët e tij me standarde të larta etike dhe përkushtim maksimal. Zyra e tij në Mitrovicë ofron shërbime juridike të nivelit të lartë për klientë që kërkojnë seriozitet dhe rezultate reale.</p>
+    
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="section-title">Fusha të Praktikës</h2>
+  <div class="services">
+    <div class="card">
+      <h3>E Drejta Penale</h3>
+      <p>Përfaqësim i fuqishëm dhe mbrojtje strategjike në të gjitha fazat e procedurës penale.</p>
+    </div>
+    <div class="card">
+      <h3>E Drejta Civile</h3>
+      <p>Zgjidhje ligjore për konteste civile, kontrata dhe përgjegjësi juridike.</p>
+    </div>
+    <div class="card">
+      <h3>E Drejta Familjare</h3>
+      <p>Trajtim diskret dhe profesional në çështje familjare dhe martesore.</p>
+    </div>
+    <div class="card">
+      <h3>E Drejta Biznesore</h3>
+      <p>Këshillim juridik për kompani, investime dhe çështje tregtare.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <div>
+      <h3>Informata Kontakti</h3>
+      <p><strong>Lokacioni:</strong> Mitrovicë</p>
+      <p><strong>Telefoni:</strong> 045 883 034</p>
+      <p><strong>Orari:</strong> E Hënë – E Premte, 09:00 – 17:00</p>
+    </div>
+    <div>
+      <h3>Angazhim Profesional</h3>
+      <p>• Diskrecion dhe konfidencialitet absolut</p>
+      <p>• Qasje strategjike dhe transparente</p>
+      <p>• Përfaqësim ligjor i nivelit të lartë</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 BARJA LAW | Sylejman Barja, Avokat. Të gjitha të drejtat e rezervuara.
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
